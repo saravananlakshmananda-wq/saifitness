@@ -369,7 +369,7 @@ body {
             rgba(5, 10, 5, 0.15) 45%,
             rgba(5, 10, 5, 0.94) 100%
         ),
-        url("gym-hero.jpg");
+        url("gym-hero.webp");
     background-position: center;
     background-size: 100%;
     background-repeat: no-repeat;
