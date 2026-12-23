@@ -300,3 +300,7 @@ if (currentYearElement) {
         if (e.key === "ArrowRight") renderSlide(currentIndex + 1);
     });
 })();
+
+  if (window.location.pathname === "/index.html" || window.location.hash === "#home") {
+    window.location.replace("https://saifitnessstudio.online/");
+  }
